@@ -1,0 +1,21 @@
+# Build
+/target/
+
+# Local Maven distribution (downloaded manually)
+/apache-maven-3.9.12/
+
+# IDEs
+/.idea/
+/.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# H2 file DB artifacts (if file mode is used locally)
+*.mv.db
+*.trace.db
